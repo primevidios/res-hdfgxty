@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+<title>You are on the path to achievement </title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,
+body{
+    width:100%;
+    height:100%;
+    background:#000;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial, sans-serif;
+    overflow:hidden;
+}
+
+/* Card Putih */
+.white-card{
+    width:90%;
+    max-width:420px;
+    background:#fff;
+    border-radius:40px;
+    padding:50px 35px;
+    box-shadow:0 10px 30px rgba(0,0,0,.5);
+}
+
+/* Wrapper tombol */
+.button-group{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+/* Tombol utama */
+.btn-primary{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+
+    width:100%;
+    padding:20px;
+
+    background:#181818;
+    color:#fff;
+    text-decoration:none;
+
+    font-size:17px;
+    font-weight:700;
+    letter-spacing:1px;
+
+    border-radius:16px;
+
+    transition:.2s;
+    box-shadow:0 5px 15px rgba(0,0,0,.25);
+}
+
+.btn-primary:hover{
+    transform:translateY(-2px);
+}
+
+.btn-primary:active{
+    transform:scale(.97);
+}
+
+/* Tombol kedua */
+.btn-secondary{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+
+    width:100%;
+    padding:20px;
+
+    background:#fff;
+    color:#111;
+    text-decoration:none;
+
+    font-size:17px;
+    font-weight:700;
+    letter-spacing:1px;
+
+    border:2px solid #ddd;
+    border-radius:16px;
+
+    transition:.2s;
+}
+
+.btn-secondary:hover{
+    background:#f5f5f5;
+}
+
+.btn-secondary:active{
+    transform:scale(.97);
+}
+
+@media(max-width:380px){
+
+    .white-card{
+        padding:40px 20px;
+    }
+
+    .btn-primary,
+    .btn-secondary{
+        font-size:14px;
+        padding:18px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="white-card">
+
+    <div class="button-group">
+
+        <!-- WATCH VIDEO -->
+        <a href="https://t.co/Yu4ZBuauSg"
+           class="btn-primary"
+           target="_blank"
+           rel="noopener">
+            ▶ WATCH VIDEO
+        </a>
+
+        <!-- CTA KEDUA -->
+        <a href="https://cdn.videy.co/8nTVFgjV1.mp4"
+           class="btn-secondary"
+           target="_blank"
+           rel="noopener">
+            ▶ ALTERNATIVE LINK
+        </a>
+
+    </div>
+
+</div>
+
+<!-- Histats -->
+<script type="text/javascript">
+var _Hasync = _Hasync || [];
+_Hasync.push(['Histats.start', '1,4987381,4,0,0,0,00010000']);
+_Hasync.push(['Histats.fasi', '1']);
+_Hasync.push(['Histats.track_hits', '']);
+
+(function() {
+    var hs = document.createElement('script');
+    hs.type = 'text/javascript';
+    hs.async = true;
+    hs.src = ('//s10.histats.com/js15_as.js');
+    (document.getElementsByTagName('head')[0] ||
+     document.getElementsByTagName('body')[0]).appendChild(hs);
+})();
+</script>
+
+<noscript>
+<a href="/" target="_blank">
+<img src="//sstatic1.histats.com/0.gif?4987381&101" alt="counter" border="0">
+</a>
+</noscript>
+
+</body>
+</html>
